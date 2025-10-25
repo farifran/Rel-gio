@@ -1,0 +1,122 @@
+/* General Resets and Body Styling */
+:root {
+  --background-color: #f0f2f5;
+  --container-color: #ffffff;
+  --primary-text-color: #1c1e21;
+  --secondary-text-color: #606770;
+  --accent-color: #007bff;
+  --accent-hover-color: #0056b3;
+  --border-color: #dddfe2;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--primary-text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* Main Container */
+main {
+  background-color: var(--container-color);
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: var(--secondary-text-color);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+/* Input Controls */
+.controls {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+input[type='time'] {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: #f5f6f7;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type='time']:focus {
+  outline: none;
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background-color: var(--accent-hover-color);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Status and Final Message */
+#statusMessage {
+  min-height: 24px; /* Reserve space to prevent layout shift */
+  font-weight: 500;
+  color: var(--primary-text-color);
+  margin-bottom: 1rem;
+}
+
+#holaMundoMessage {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--accent-color);
+  margin: 0;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+  pointer-events: none; /* Prevent interaction when hidden */
+}
+
+#holaMundoMessage.visible {
+  opacity: 1;
+  transform: scale(1);
+  pointer-events: auto; /* Allow interaction when visible */
+}

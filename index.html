@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hola Mundo Scheduler</title>
+    <link rel="stylesheet" href="index.css" />
+  <script type="importmap">
+{
+  "imports": {
+    "crypto": "https://aistudiocdn.com/crypto@^1.0.1",
+    "@vercel/kv": "https://aistudiocdn.com/@vercel/kv@^3.0.0",
+    "web-push": "https://aistudiocdn.com/web-push@^3.6.7"
+  }
+}
+</script>
+</head>
+  <body>
+    <main>
+      <h1>Hola Mundo Scheduler</h1>
+      <p>Select a time to see the message.</p>
+      <div class="controls">
+        <input type="time" id="alarmTime" aria-label="Alarm time" />
+        <button id="setAlarmBtn">Set Alarm</button>
+      </div>
+      <p id="statusMessage" role="status"></p>
+      <p id="holaMundoMessage">Hola Mundo!</p>
+    </main>
+    <script type="module" src="index.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "Hola Mundo Scheduler",
+  "description": "A simple app to schedule a 'Hola Mundo' message at a specific time.",
+  "requestFramePermissions": []
+}
